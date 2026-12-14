@@ -29,7 +29,7 @@ install.packages(c("tidyverse", "rmarkdown", "survivoR"))
 rmarkdown::render("survivor_analysis.Rmd")
 ```
 
-This renders `survivor_analysis.md` and its figures. I wrote the analysis in 2025. The report here was re-rendered in December 2026 with the latest survivoR data, so counts may differ slightly from the original.
+This renders `survivor_analysis.md` and its figures. I wrote the analysis in May 2025. The report here was re-rendered in December 2026 with the latest survivoR data, so counts may differ slightly from the original.
 
 ## Files
 
